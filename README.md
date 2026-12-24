@@ -53,7 +53,7 @@ The counts reflect each method's definition and settings (for example, Isolation
 
 | Date | Daily return | Relative volume | Reported context |
 |------|-------------:|----------------:|------------------|
-| 2026-02-12 | −5.00% | 1.43 | Reports of a Siri delay and a regulatory review of Apple News |
+| $\small 2026-02-12$ | −5.00% | 1.43 | Reports of a Siri delay and a regulatory review of Apple News |
 | 2026-06-25 | −6.12% | 2.00 | Price increases on Macs and iPads, tied to rising memory costs |
 | 2026-06-26 | +3.14% | 4.65 | Rebound after the previous day's selloff, on unusually heavy volume |
 | 2026-07-31 | −7.35% | 2.61 | Earnings day: supply constraints and a soft outlook |
